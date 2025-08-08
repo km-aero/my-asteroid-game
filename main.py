@@ -48,7 +48,7 @@ def main():
         for asteroid in asteroids:
             for shot in shots:
                 if asteroid.iscollision(shot):
-                    asteroid.kill()
+                    asteroid.split()
                     shot.kill()
 
 
